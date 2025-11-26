@@ -1,0 +1,5 @@
+{
+  "name": "trading view策略生成器",
+  "description": "A professional-grade tool powered by Gemini AI to generate advanced, high-probability Pine Script v5 strategies for TradingView, optimized for the 1-hour timeframe.",
+  "requestFramePermissions": []
+}
